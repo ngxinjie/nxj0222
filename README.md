@@ -12,7 +12,7 @@
 
 - 📚 Currently mastering data engineering fundamentals, algorithms, and object-oriented programming.
 - 💻 **Tech Stack I'm Working With:**
-  - **Languages:** C++ (Primary), learning Python & SQL
+  - **Languages:** C++ (Primary), learning Python, C & SQL
   - **Tools:** Git, GitHub, Linux / Command Line
 - 🎯 **Current Focus:** Deepening my knowledge in C++ data structures and low-level system design before expanding into big data tools.
 - 📬 **Reach Me:** <p align="left">
