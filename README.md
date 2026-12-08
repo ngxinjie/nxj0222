@@ -26,8 +26,9 @@
 
 ### 📊 GitHub Stats
 <p align="left">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=ngxinjie&show_icons=true" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ngxinjie&layout=compact" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=ngxinjie&rank_icon=github&include_all_commits=true&theme=ambient_gradient" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs?username=ngxinjie&layout=compact&langs_count=4&theme=light_github" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs?username=ngxinjie&layout=compact&langs_count=4&theme=light_github" />
 </p>
 
 ---
