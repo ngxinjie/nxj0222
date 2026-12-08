@@ -17,7 +17,7 @@
 - 🎯 **Current Focus:** Deepening my knowledge in C++ data structures and low-level system design before expanding into big data tools.
 - 📬 **Reach Me:** <p align="left">
   <a href="https://www.linkedin.com/in/xin-jie-ng22" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" style="border-radius: 12px; height: 28px;" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
   <a href="mailto:ngxinjie@graduate.utm.my" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" style="border-radius: 12px; height: 28px;" alt="Gmail" />
