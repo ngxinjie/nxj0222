@@ -25,11 +25,18 @@
 </p>
 
 ### 📊 GitHub Stats
-<p align="left">
-  <img height="180" src="https://github-stats-extended.vercel.app/api?username=ngxinjie&rank_icon=github&include_all_commits=true&theme=ambient_gradient" />
-  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs?username=ngxinjie&layout=compact&langs_count=4&theme=light_github" />
-  <img height="180" src="https://github-stats-extended.vercel.app/api/pin?username=ngxinjie&repo=ngxinjie%2Fnxj0222&show_owner=true&description_lines_count=1&disable_animations=false&theme=light_github_repocard" />
-</p>
+<table>
+  <tr>
+    <td>
+      <img height="180" src="https://github-stats-extended.vercel.app/api?username=ngxinjie&rank_icon=github&include_all_commits=true&theme=ambient_gradient" />
+    </td>
+    <td>
+      <img height="90" src="https://github-stats-extended.vercel.app/api/top-langs?username=ngxinjie&layout=compact&langs_count=4&theme=light_github" />
+      <br/>
+      <img height="90" src="https://github-stats-extended.vercel.app/api/pin?username=ngxinjie&repo=ngxinjie%2Fnxj0222&show_owner=true&description_lines_count=1&disable_animations=false&theme=light_github_repocard" />
+    </td>
+  </tr>
+</table>
 
 ---
 
