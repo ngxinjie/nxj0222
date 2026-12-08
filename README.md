@@ -31,13 +31,12 @@
       <img height="180" src="https://github-stats-extended.vercel.app/api?username=ngxinjie&rank_icon=github&include_all_commits=true&theme=ambient_gradient" />
     </td>
     <td width="50%">
-      <img height="90" src="https://github-stats-extended.vercel.app/api/top-langs?username=ngxinjie&layout=compact&langs_count=4&theme=light_github" />
+      <img height="130" src="https://github-stats-extended.vercel.app/api/top-langs?username=ngxinjie&layout=compact&langs_count=4&theme=light_github" />
       <br/>
-      <img height="90" src="https://github-stats-extended.vercel.app/api/pin?username=ngxinjie&repo=ngxinjie%2Fnxj0222&show_owner=true&description_lines_count=1&disable_animations=false&theme=light_github_repocard" />
+      <img height="130" src="https://github-stats-extended.vercel.app/api/pin?username=ngxinjie&repo=ngxinjie%2Fnxj0222&show_owner=true&description_lines_count=1&disable_animations=false&theme=light_github_repocard" />
     </td>
   </tr>
 </table>
-
 ---
 
 > *"Without big data, you are blind and deaf and in the middle of a freeway."* — Geoffrey Moore
