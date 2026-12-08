@@ -33,7 +33,7 @@
     <td width="50%">
       <img height="130" src="https://github-stats-extended.vercel.app/api/top-langs?username=ngxinjie&layout=compact&langs_count=4&theme=light_github" />
       <br/>
-      <img height="130" src="https://github-stats-extended.vercel.app/api/pin?username=ngxinjie&repo=ngxinjie%2Fnxj0222&show_owner=true&description_lines_count=1&disable_animations=false&theme=light_github_repocard" />
+      <img height="130" src="https://github-stats-extended.vercel.app/api/pin?username=ngxinjie&repo=ngxinjie%2Fnxj0222&show_owner=true&description_lines_count=1&disable_animations=false&theme=light_github_repocard&card_width=300" />
     </td>
   </tr>
 </table>
