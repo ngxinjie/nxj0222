@@ -1,8 +1,5 @@
 # Hi there, I'm Xin Jie 👋
 
-<img src="pic.jpg" width="200" align="right" alt="Profile Picture" style="border-radius: 10px; margin-left: 20px;">
-
-
 🎓 **1st Year Data Engineering Student** @ Universiti Teknologi Malaysia (UTM)  
 💡 Passionate about building strong foundations in software engineering, data systems, and problem-solving.
 
